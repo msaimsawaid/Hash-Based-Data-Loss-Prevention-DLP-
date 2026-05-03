@@ -1,0 +1,40 @@
+PUBLIC DOCUMENT - COMPANY ANNOUNCEMENT
+======================================
+
+Document ID: PUB-2024-045
+Classification: PUBLIC
+Date: April 27, 2026
+
+Company Welcomes New Team Members
+----------------------------------
+
+We are excited to announce the following new hires joining our team:
+
+1. Sarah Johnson - Senior Software Engineer
+   - Background: 10 years in cybersecurity
+   - Previous: GlobalTech Solutions
+   - Focus: Cryptographic systems
+
+2. Michael Chen - Product Manager
+   - Background: 8 years in enterprise software
+   - Previous: InnovateCorp
+   - Focus: Data protection solutions
+
+3. Emily Rodriguez - UX Designer
+   - Background: 6 years in user experience
+   - Previous: DesignHub
+   - Focus: Security interface design
+
+Upcoming Events:
+----------------
+- Company Town Hall: May 15, 2026
+- Quarterly All-Hands: June 30, 2026
+- Summer Team Building: July 2026
+
+Contact Information:
+-------------------
+HR Department: hr@company.com
+General Inquiries: info@company.com
+Website: www.company.com
+
+This document may be shared publicly and does not contain sensitive information.
